@@ -8,5 +8,6 @@ dependencies:
   - numpy>=1.24
   - astropy>=5.3
   - plotly
+  - matplotlib
   - jupyter
   - pip
